@@ -9,3 +9,6 @@ Lately, I've been exploring harness engineering for coding agents, building reus
 **Day to day:** Python, LangGraph, FastAPI, Qdrant, Claude Code, Codex, AWS, Docker.
 
 [Website](https://gabrivoy.github.io/) · [CV](https://gabrivoy.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/ribeiroggabriel/)
+
+**Published articles:**
+- [What I Learned Building a Scaling Detection System](https://gabrivoy.github.io/technical/what-i-learned-building-a-scaling-detection-system/): Applied ML and Statistics for O&G and industrial systems.
